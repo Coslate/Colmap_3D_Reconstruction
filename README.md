@@ -18,8 +18,8 @@ Pipeline:
 - `outputs/sparse_points.ply`: sparse COLMAP point cloud
 - `outputs/camera_poses.png`: camera trajectory visualization
 - `outputs/reconstruction_filtered.png`: filtered sparse reconstruction screenshot
-- `gaussian-splatting/output/b64a9023-1/train/ours_5000/renders/*.png`: Gaussian Splatting rendered views
-- `gaussian-splatting/output/b64a9023-1/point_cloud/iteration_5000/point_cloud.ply`: Gaussian model output
+- `outputs/gaussian_splatting_output/ours_5000/render/*.png`: Gaussian Splatting rendered views
+- `outputs/gaussian_splatting_output/b64a9023-1/point_cloud/iteration_5000/point_cloud.ply`: Gaussian model output
 
 ## Input Video
 Input handheld video used for reconstruction.
@@ -52,24 +52,24 @@ Gaussian centers exported from the trained Gaussian Splatting model.
 
 ### View 1
 **Rendered**
-![GS Render 1](gaussian-splatting/output/b64a9023-1/train/ours_5000/renders/00000.png)
+![GS Render 1](outputs/gaussian_splatting_output/ours_5000/render/00000.png)
 
 **Ground Truth**
-![Ground Truth 1](gaussian-splatting/output/b64a9023-1/train/ours_5000/gt/00000.png)
+![Ground Truth 1](outputs/gaussian_splatting_output/ours_5000/gt/00000.png)
 
 ### View 2
 **Rendered**
-![GS Render 2](gaussian-splatting/output/b64a9023-1/train/ours_5000/renders/00049.png)
+![GS Render 2](outputs/gaussian_splatting_output/ours_5000/render/00049.png)
 
 **Ground Truth**
-![Ground Truth 2](gaussian-splatting/output/b64a9023-1/train/ours_5000/gt/00049.png)
+![Ground Truth 2](outputs/gaussian_splatting_output/ours_5000/gt/00049.png)
 
 ### View 3
 **Rendered**
-![GS Render 3](gaussian-splatting/output/b64a9023-1/train/ours_5000/renders/00162.png)
+![GS Render 3](outputs/gaussian_splatting_output/ours_5000/render/00162.png)
 
 **Ground Truth**
-![Ground Truth 3](gaussian-splatting/output/b64a9023-1/train/ours_5000/gt/00162.png)
+![Ground Truth 3](outputs/gaussian_splatting_output/ours_5000/gt/00162.png)
 
 ## Issues / Limitations
 - The reconstruction is based on monocular video, so it does not recover true metric scale.
