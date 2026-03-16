@@ -19,7 +19,7 @@ Pipeline:
 - `outputs/camera_poses.png`: camera trajectory visualization
 - `outputs/reconstruction_filtered.png`: filtered sparse reconstruction screenshot
 - `outputs/gaussian_splatting_output/ours_5000/render/*.png`: Gaussian Splatting rendered views
-- `outputs/gaussian_splatting_output/b64a9023-1/point_cloud/iteration_5000/point_cloud.ply`: Gaussian model output
+- `outputs/gaussian_splatting_output/b64a9023-1/point_cloud/iteration_5000/point_cloud.ply`: [Google Drive link](https://drive.google.com/file/d/1m13Js_IqT8l5shAw48ZWspipsPBYQ6cy/view?usp=sharing)
 
 ## Input Video
 Input handheld video used for reconstruction.
